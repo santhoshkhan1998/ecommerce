@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sauce Demo Store</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">Sauce Demo</div>
+        <nav class="nav">
+          <a href="/">Products</a>
+          <a href="#" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
+          <button id="login-btn">Login</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <div class="badge">NEW ARRIVALS</div>
+          <h1>Quality gear for everyday life</h1>
+          <p>Shop essential products and checkout in one flow.</p>
+        </div>
+        <div class="badge">Free shipping over $50</div>
+      </section>
+
+      <h2 class="section-title">Products</h2>
+      <div id="product-list" class="grid"></div>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
